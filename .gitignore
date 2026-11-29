@@ -1,0 +1,13 @@
+raw_data/hagrid-sample-30k-384p/
+raw_data/hagrid.zip
+dataset/
+wheels/
+runs/
+__pycache__/
+*.pyc
+*.cache
+*.log
+*.pt
+*.onnx
+.env
+.venv/
